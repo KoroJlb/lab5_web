@@ -1,0 +1,127 @@
+/* Основні налаштування сторінки */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #cfe2f3;
+}
+
+* { box-sizing: border-box; }
+
+/* Кольори блоків */
+.b1 { background: #b6d7a8; }
+.b2 { background: #fce5cd; }
+.b3 { background: #d9ead3; }
+.b4 { background: #ffe599; }
+.b5 { background: #fff; }
+.b6 { background: #d9ead3; }
+.b7 { background: #cfe2f3; }
+
+/* Загальні стилі рамки та блоку */
+.box { 
+    border: 1px solid black !important; 
+    padding: 10px; 
+    width: 100%; 
+    display: block;
+}
+
+/* Маленькі блоки X та Y */
+.box.x, .box.y {
+    background: #fff; 
+    width: auto !important; 
+    display: inline-block;
+    min-width: 40px; 
+    text-align: center;
+    margin: 0;
+}
+
+.p-0 { padding: 0 !important; }
+
+/* Головна таблична розмітка */
+.site-table-wrapper {
+    display: table;
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+}
+
+.site-row { display: table-row; }
+.site-cell { display: table-cell; vertical-align: top; }
+
+/* Висота рядків: шапка і підвал мінімальні, контент розтягується */
+.header-row, .footer-row { height: 1px; } 
+.content-row { height: auto; } 
+
+.b1, .b7 { width: 100%; min-height: 80px; padding: 0 !important; border: 1px solid black !important;} 
+
+/* Внутрішня таблиця для центрування в шапці/підвалі */
+.hf-table { display: table; width: 100%; height: 100%; min-height: 80px; }
+.hf-cell { display: table-cell; vertical-align: middle; padding: 10px 20px; }
+.hf-left { text-align: left; width: 30%; }
+.hf-center { text-align: center; width: 40%; }
+.hf-right { text-align: right; width: 30%; }
+
+/* Стилі меню навігації */
+.hf-center a {
+    color: black !important;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 5px;
+}
+.hf-center a:hover { text-decoration: underline; }
+.hf-center a:visited { color: black !important; }
+
+/* Структура контенту (колонки) */
+.columns-table {
+    display: table;
+    width: 100%;
+    height: 100%;
+    table-layout: fixed; 
+    border-collapse: separate; 
+    border-spacing: 0;
+}
+
+.col-cell { display: table-cell; vertical-align: top; height: 100%; }
+
+/* Імітація відступу через бордер */
+.fake-gap-right {
+    background-clip: padding-box;
+    border-right: 80px solid #cfe2f3; 
+}
+
+/* Пропорції колонок */
+.col-left { width: 30%; }
+.col-center { width: 30%; }
+.col-right-wrapper { width: 40%; padding: 0; border: none; }
+
+/* Права колонка (вкладена таблиця) */
+.right-outer-table {
+    display: table; width: 100%; height: 100%;
+    border-collapse: separate; border-spacing: 0;
+}
+.tr-top { display: table-row; height: 1px; } 
+.tr-bottom { display: table-row; height: auto; } 
+.td-full { display: table-cell; width: 100%; padding: 0; vertical-align: top; }
+
+/* Нижні блоки 5 та 6 */
+.inner-b5-b6-table {
+    display: table; width: 100%; height: 100%; 
+    border-collapse: separate; border-spacing: 0; table-layout: fixed; 
+}
+.tr-fill { display: table-row; height: 100%; }
+.td-half { display: table-cell; width: 50%; vertical-align: top; height: 100%; padding: 0; }
+
+.b4 { min-height: 200px; border-bottom: none !important; } 
+.fill { height: 100%; }
+
+/* Розподіл відступів для симетрії блоків 5 і 6 */
+.b5-cell { 
+    border-right: 40px solid #cfe2f3; 
+    background-clip: padding-box; 
+}
+.b6-cell { 
+    border-left: 40px solid #cfe2f3; 
+    background-clip: padding-box; 
+    border-right: none;
+}

@@ -1,0 +1,99 @@
+/* --- БАЗОВІ НАЛАШТУВАННЯ --- */
+html, body { 
+    height: 100%; 
+    margin: 0; 
+    padding: 0;
+    font-family: Arial, sans-serif; 
+    background: #cfe2f3; 
+}
+
+/* Кольори фону для блоків */
+.b1 { background: #b6d7a8; }
+.b2 { background: #fce5cd; }
+.b3 { background: #d9ead3; }
+.b4 { background: #ffe599; }
+.b5 { background: #fff; }
+.b6 { background: #d9ead3; }
+.b7 { background: #cfe2f3; }
+
+/* Стилі для рамок та технічних блоків */
+.x, .y { background: #fff; padding: 0 10px; border: 1px solid #000; }
+.box { border: 1px solid black; padding: 10px; box-sizing: border-box; }
+
+
+/* --- ГОЛОВНА ОБГОРТКА (FLEX) --- */
+.site-wrapper {
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column; 
+    margin: 0;
+    padding: 0;
+    gap: 0; 
+}
+
+/* Шапка і підвал */
+.b1, .b7 { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    min-height: 120px; 
+}
+
+/* Меню в шапці */
+.b1 nav { display: flex; gap: 15px; }
+.b1 nav a { text-decoration: none; color: black; font-weight: bold; }
+
+
+/* --- ОСНОВНИЙ КОНТЕНТ --- */
+.main-content {
+    display: flex;
+    flex: 1; 
+    gap: 80px; 
+}
+
+/* Налаштування ширини колонок */
+.col-left { 
+    width: 20%; 
+}
+
+.col-center { 
+    width: 30%; 
+}
+
+.col-right-wrapper { 
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 0; 
+}
+
+
+/* --- ВНУТРІШНІ БЛОКИ (ПРАВА КОЛОНКА) --- */
+
+/* Жовтий блок 4 */
+.b4 { 
+    width: 100%; 
+    align-self: flex-start; 
+    min-height: 180px; 
+}
+
+/* Контейнер для блоків 5 і 6 */
+.b5-b6-row { 
+    display: flex; 
+    flex: 1; 
+    gap: 80px; 
+}
+
+/* Самі блоки 5 і 6 */
+.b5, .b6 { 
+    width: 50%; 
+}
+
+
+
+@media (max-width: 768px) {
+
+    .main-content { flex-direction: column; }
+    .col-left, .col-center, .col-right-wrapper, .b5, .b6 { width: 100%; }
+}
